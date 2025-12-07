@@ -1,7 +1,23 @@
 version = 1
+revision = 3
 requires-python = ">=3.11"
+
+[[package]]
+name = "fonts"
+version = "0.0.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/2a/b8/a418ce2393809882f7f3e0a948f148ae2fb396e24b84b3148f37b4e9ac0e/fonts-0.0.3.tar.gz", hash = "sha256:c626655b75a60715e118e44e270656fd22fd8f54252901ff6ebf1308ad01c405", size = 2876, upload-time = "2018-10-03T15:47:33.659Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3e/6a/ff04b5b3d22389aa57d09989ea708b93ca8f09ff57828d1ffb12ae6424a6/fonts-0.0.3-py3-none-any.whl", hash = "sha256:e5f551379088ab260c2537980c3ccdff8af93408d9d4fa3319388d2ee25b7b6d", size = 4170, upload-time = "2018-10-03T15:47:32.382Z" },
+]
 
 [[package]]
 name = "python-template"
 version = "0.1.0"
 source = { virtual = "." }
+dependencies = [
+    { name = "fonts" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "fonts", specifier = ">=0.0.3" }]
